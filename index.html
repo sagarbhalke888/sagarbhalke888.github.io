@@ -1,0 +1,102 @@
+---
+layout: default
+title: Home
+---
+<section class="hero">
+  <div class="avatar" aria-hidden="true">SB</div>
+  <div>
+    <h1>Hi, I'm Sagar 👋</h1>
+    <p class="lead">
+      Data Scientist with 4+ years of experience building ML, forecasting and GenAI
+      systems that ship to production. Currently a Data Scientist at
+      <strong>Praval Infotech</strong>, based in {{ site.location }}.
+    </p>
+    <p class="lead muted">
+      This is where I write about what I build and learn: forecasting, RAG,
+      LLM agents, computer vision and MLOps.
+    </p>
+    <div class="cta">
+      <a class="btn" href="{{ '/blog/' | relative_url }}">Read the blog</a>
+      {% if site.social.linkedin != "" %}<a class="btn ghost" href="https://www.linkedin.com/in/{{ site.social.linkedin }}">LinkedIn</a>{% endif %}
+      {% if site.social.github != "" %}<a class="btn ghost" href="https://github.com/{{ site.social.github }}">GitHub</a>{% endif %}
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="timeline">
+    <div class="item">
+      <div class="when">Dec 2026 – Present</div>
+      <div>
+        <h3>Data Scientist · Praval Infotech</h3>
+        <p>Working on applied ML and LLM-powered automation.</p>
+      </div>
+    </div>
+    <div class="item">
+      <div class="when">Tredence · Pune</div>
+      <div>
+        <h3>Data Scientist</h3>
+        <p>Built AI-driven forecasting platforms, including an XGBoost + TiDE ensemble, with MLflow tracking, model registry and performance monitoring on Azure ML.</p>
+      </div>
+    </div>
+    <div class="item">
+      <div class="when">ICICI Lombard · Mumbai</div>
+      <div>
+        <h3>Data Scientist</h3>
+        <p>Built a RAG-based insurance Q&amp;A bot over policy documents, brochures and website content, using OpenAI embeddings and Azure AI Search.</p>
+      </div>
+    </div>
+    <div class="item">
+      <div class="when">Acxiom Technologies · Mumbai</div>
+      <div>
+        <h3>Associate Consultant</h3>
+        <p>Data science and analytics for client engagements.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>What I work with</h2>
+  <div class="skills">
+    <div>
+      <h4>Machine learning</h4>
+      <p>Classical ML · XGBoost · custom deep learning models · time-series forecasting (TiDE, ensembles)</p>
+    </div>
+    <div>
+      <h4>GenAI</h4>
+      <p>GPT-4o · prompt engineering · RAG · embeddings &amp; vector search · LLM-based automation &amp; agents</p>
+    </div>
+    <div>
+      <h4>Computer vision</h4>
+      <p>YOLO object detection · OpenCV</p>
+    </div>
+    <div>
+      <h4>MLOps</h4>
+      <p>MLflow experiment tracking &amp; model registry · model monitoring · Azure ML</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Education &amp; teaching</h2>
+  <p><strong>B.E. in Computer Engineering</strong>, University of Mumbai.</p>
+  <p class="muted">During my third year I taught Python, ML and AI at a training institute, and had the highest placement ratio among the instructors there. Teaching is still one of my favourite things, which is a big reason this blog exists.</p>
+</section>
+
+<section>
+  <div class="section-head">
+    <h2>Latest posts</h2>
+    <a href="{{ '/blog/' | relative_url }}">All posts →</a>
+  </div>
+  <ul class="post-list">
+    {% for post in site.posts limit:5 %}
+    <li>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <span class="date">{{ post.date | date: "%b %-d, %Y" }}</span>
+      {% if post.excerpt %}<p>{{ post.excerpt | strip_html | truncatewords: 28 }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>

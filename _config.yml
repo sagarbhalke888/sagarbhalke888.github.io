@@ -1,0 +1,30 @@
+# ---------------------------------------------------------------
+#  Site settings — edit these to make it yours
+# ---------------------------------------------------------------
+title: Sagar Bhalke
+tagline: Data Scientist · ML, Forecasting & GenAI
+description: >-
+  Notes and write-ups on machine learning, time-series forecasting,
+  GenAI and building AI products — by Sagar Bhalke.
+author: Sagar Bhalke
+location: Hyderabad, India
+
+# Contact links — fill in the ones you want shown (leave blank to hide)
+social:
+  github: "sagarbhalke888"
+  linkedin: ""      # LinkedIn profile slug, e.g. sagar-bhalke
+  email: ""         # e.g. you@example.com
+  twitter: ""       # X/Twitter handle without @
+
+# ---------------------------------------------------------------
+#  Build settings (no need to change)
+# ---------------------------------------------------------------
+permalink: /blog/:year/:month/:title/
+markdown: kramdown
+kramdown:
+  syntax_highlighter: rouge
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+exclude:
+  - README.md
